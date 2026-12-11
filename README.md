@@ -2,6 +2,8 @@
 
 An interactive data application exploring escalated NYC sanitation violations and outstanding fines on small residential properties.
 
+[View the Live Interactive Dashboard](https://nyc-sanitation-fines-explorer.streamlit.app/)
+
 ## About the Project
 
 This project examines sanitation enforcement on 1–3 unit residential properties in two New York City ZIP codes, 10469 and 11207.
